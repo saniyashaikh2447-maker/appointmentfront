@@ -1,0 +1,50 @@
+*
+{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+.mycontainer
+{
+    display: flex;
+    flex-direction: row;
+}
+.sidebar
+{
+    width: 300px;
+    height: 100vh;
+    background-color: cadetblue;
+    padding-top: 30px;
+}
+.sidebar ul
+{
+    list-style-type: none;
+    padding: 0px;
+}
+.sidebar ul li
+{
+   
+    border-bottom: solid 1px grey;
+}
+.sidebar ul li a
+{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: block;
+}
+.sidebar ul li a:hover
+{
+    background-color: blue;
+}
+.main
+{
+    flex: 1;
+    background-color: beige;
+}
+.header{
+    padding:10px;
+    background-color:cyan;
+    font-weight: bold;
+}
